@@ -8,7 +8,8 @@ plugins {
 android {
     namespace = "com.orailnoor.privateagent"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    ndkVersion = "27.2.12479018"
+    ndkPath = "/opt/android-sdk/ndk/27.2.12479018"
 
     compileOptions {
         isCoreLibraryDesugaringEnabled = true
